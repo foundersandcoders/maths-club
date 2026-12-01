@@ -2,6 +2,8 @@
 
 Question sheets and cheatsheets for the maths club, building from vectors and calculus up to the maths inside a language model.
 
+[`cheatsheet.pdf`](cheatsheet.pdf) has every formula from the sessions so far in one place.
+
 Each session folder has:
 
 - `questions.pdf`: the questions for that session
