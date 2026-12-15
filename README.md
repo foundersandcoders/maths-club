@@ -17,7 +17,7 @@ Session 05 also has [`additional-questions.pdf`](session-05/additional-questions
 | [02](session-02) | Calculus, continued: the chain rule and partial derivatives |
 | [03](session-03) | A tiny language model: forward pass, softmax, loss and decoding |
 | [04](session-04) | Matrices: products, transpose, inner and outer products |
-| [05](session-05) | A tiny language model: backpropagation, from the loss to the output layer |
+| [05](session-05) | A tiny language model: backpropagation, from the loss back to every parameter |
 
 From session 03 onwards, every session uses the same tiny language model, which knows three words: *the*, *cat* and *sat*.
 
