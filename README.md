@@ -9,6 +9,8 @@ Each session folder has:
 - `questions.pdf`: the questions for that session
 - `cheatsheet.pdf`: the formulae you'll need
 
+Session 05 also has [`additional-questions.pdf`](session-05/additional-questions.pdf): extra practice on the chain rule and matrix products.
+
 | Session | Topic |
 | --- | --- |
 | [01](session-01) | Vectors, similarity and differentiation |
